@@ -1,0 +1,12 @@
+{
+  "ok": true,
+  "verified_assets": 224,
+  "templates": 85,
+  "images": 78,
+  "clean_defaults": true,
+  "packaged_execution": "Blocked by Windows Application Control; not verified",
+  "source_desktop_execution": "Passed with Windows rounded corners and 78 images",
+  "backend_tests_passed": 113,
+  "release_path_and_origin_tests_passed": 2,
+  "landing_browser_checks": "Passed 320/390/768/1024/1440px, appearance, navigation, FAQ, images, reduced motion"
+}

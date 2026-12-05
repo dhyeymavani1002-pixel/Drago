@@ -1,0 +1,35 @@
+Drago 1.0.0 — Third-party notices
+
+Drago is an independent, unofficial project. It is not affiliated with, endorsed by,
+or approved by Supercell, Apple, Microsoft, or the emulator vendors.
+
+Game artwork and recognition templates
+Clash of Clans artwork and game UI belong to Supercell. The wall, Air Defense and
+unit asset libraries were obtained from the ClashKing Assets repository. Original
+credits, source records, and GPL-3.0 license notices are included with those assets.
+Repository: https://github.com/ClashKingInc/ClashKingAssets
+The third-party repository license does not establish unrestricted rights to the
+underlying game artwork. Supercell's Fan Content Policy excludes assets used with
+bots/automation. Inclusion here is not a representation of approval or cleared rights.
+https://supercell.com/en/fan-content-policy/
+
+Use of gameplay automation violates Supercell's rules and may lead to a permanent
+account ban. Drago does not guarantee non-detection or protection from enforcement.
+https://supercell.com/en/terms-of-service/
+https://supercell.com/en/safe-and-fair-play/
+
+Desktop and application dependencies
+Python (PSF), React (MIT), Lucide (ISC), FastAPI (MIT), Starlette (BSD), Uvicorn (BSD),
+Pydantic (MIT), NumPy (BSD), OpenCV (Apache-2.0), Pillow (HPND), pywebview (BSD),
+pythonnet (MIT), clr-loader (MIT), Bottle (MIT), and their required dependencies.
+Installed dependency license texts are retained in the release licenses directory.
+PyInstaller uses GPL with an exception allowing distribution of bundled applications.
+
+Microsoft Edge WebView2 is a separately installed Microsoft runtime; its own terms apply.
+No Microsoft runtime installer, Android emulator, game client, ADB binary, or Apple
+font file is redistributed in this release. The app uses the emulator's existing ADB.
+System fonts are used. Petrov Sans is excluded because no redistribution license
+was found in the project.
+
+The Drago dragon icon was generated for this project. Brand names identify products
+and compatibility; no affiliation or endorsement is implied.
