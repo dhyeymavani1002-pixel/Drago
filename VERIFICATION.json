@@ -6,7 +6,10 @@
   "clean_defaults": true,
   "packaged_execution": "Blocked by Windows Application Control; not verified",
   "source_desktop_execution": "Passed with Windows rounded corners and 78 images",
-  "backend_tests_passed": 113,
+  "backend_tests_passed": 116,
   "release_path_and_origin_tests_passed": 2,
-  "landing_browser_checks": "Passed 320/390/768/1024/1440px, appearance, navigation, FAQ, images, reduced motion"
+  "landing_browser_checks": "Passed 320/390/768/1024/1440px, appearance, navigation, FAQ, images, reduced motion",
+  "overlay_hotfix": "2026-12-06: frozen launch no longer requires overlay.py on disk; all four pin types covered by regression checks",
+  "overlay_dependencies_bundled": true,
+  "sha256": "abc76af59d4f099cfac3816fa2fe1777b405e8870967c45d54d8aa276b0f22a1"
 }

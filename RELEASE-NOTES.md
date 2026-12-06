@@ -1,3 +1,7 @@
+## Overlay hotfix — 6 December 2026
+
+Replaced Drago.exe to fix the 'overlay.py not found' error for Pin slots, deploy points, rage points and hero ability points. The packaged app now launches its bundled overlay directly. All 116 backend tests pass; overlay dependencies and 224 bundled assets were verified. Packaged execution remains unverified on the test PC because Windows Application Control blocks this unsigned EXE. Download the EXE and SHA256SUMS.txt again; existing user settings are preserved.
+
 # Drago 1.0.0 — First public preview
 
 A new Windows desktop home for Drago, with the glass interface, new dragon icon, Day/Night/System appearance, and the current recognition library included.
